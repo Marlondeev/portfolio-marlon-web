@@ -1,0 +1,203 @@
+:root {
+  --tw-brand-50: #eef4ff;
+  --tw-brand-100: #d8e4ff;
+  --tw-brand-200: #b5cbff;
+  --tw-brand-500: #315de6;
+  --tw-brand-600: #2447b8;
+  --tw-brand-700: #1d3c95;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(131, 169, 255, 0.28), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(45, 212, 191, 0.12), transparent 24%),
+    #f1f5f9;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top left, rgba(86, 129, 255, 0.16), transparent 26%),
+    radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.08), transparent 18%),
+    #020617;
+}
+
+.page-shell {
+  min-height: 100vh;
+  color: #1e293b;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark .page-shell {
+  color: #f8fafc;
+}
+
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.16);
+  backdrop-filter: blur(18px);
+}
+
+.dark .glass-card {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.panel-card {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.16);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.panel-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 60px rgba(49, 93, 230, 0.18);
+}
+
+.dark .panel-card {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.dark-panel {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #0f172a;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.22);
+}
+
+.highlight-panel {
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.16);
+}
+
+.dark .highlight-panel {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: #0f172a;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.22);
+}
+
+.highlight-list {
+  color: #475569;
+}
+
+.dark .highlight-list {
+  color: #cbd5e1;
+}
+
+.highlight-item {
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  background: rgba(248, 250, 252, 0.96);
+}
+
+.dark .highlight-item {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.section-label {
+  color: var(--tw-brand-600);
+}
+
+.dark .section-label {
+  color: #d8e4ff;
+}
+
+.brand-pill {
+  border: 1px solid rgba(181, 203, 255, 0.8);
+  background: rgba(238, 244, 255, 0.95);
+  color: var(--tw-brand-700);
+}
+
+.dark .brand-pill {
+  border-color: rgba(181, 203, 255, 0.18);
+  background: rgba(86, 129, 255, 0.12);
+  color: #d8e4ff;
+}
+
+.chip {
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  background: rgba(255, 255, 255, 0.95);
+  color: #334155;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.dark .chip {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(15, 23, 42, 0.9);
+  color: #e2e8f0;
+}
+
+.project-chip {
+  border: 1px solid rgba(181, 203, 255, 0.8);
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--tw-brand-700);
+}
+
+.dark .project-chip {
+  border-color: rgba(181, 203, 255, 0.18);
+  background: rgba(86, 129, 255, 0.12);
+  color: #eaf0ff;
+}
+
+.icon-tile {
+  background: rgba(216, 228, 255, 0.8);
+}
+
+.dark .icon-tile {
+  background: rgba(86, 129, 255, 0.12);
+}
+
+.project-surface {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(238, 244, 255, 0.88));
+}
+
+.dark .project-surface {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(15, 23, 42, 0.82));
+}
+
+.theme-button,
+.mobile-button {
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.dark .theme-button,
+.dark .mobile-button {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.hero-image {
+  max-height: 620px;
+  background: rgba(238, 244, 255, 0.95);
+  object-position: center 18%;
+}
+
+.text-body {
+  color: #475569;
+}
+
+.dark .text-body {
+  color: #cbd5e1;
+}
+
+.text-soft {
+  color: #64748b;
+}
+
+.dark .text-soft {
+  color: #cbd5e1;
+}
+
+.hero-link {
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.dark .hero-link {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(15, 23, 42, 0.9);
+}
